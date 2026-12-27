@@ -29,7 +29,7 @@
 </td>
 <td width="45%" valign="top">
 <h2>Top Languages</h2>
-<img src="./languages-vertical.svg" alt="Top Languages" width="300">
+<img src="./languages-vertical.svg" alt="Top Languages" width="100%">
 </td>
 </tr>
 </table>
