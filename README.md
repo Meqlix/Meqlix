@@ -30,4 +30,4 @@
 
 # 📊 Top Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Meqlix&layout=donut&theme=transparent&langs_count=10&hide_border=true)
+![Top Languages](./languages.svg)
