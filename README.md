@@ -1,11 +1,11 @@
-<img src="./profile.svg" alt="Meqlix — Software development" width="100%">
+<img src="./profile.svg" alt="Meq1ix — Software development" width="100%">
 
-I build software with an interest in practical tools, automation, and AI.
+I develop applications and explore AI.
 
 ## Projects
 
 **[Android Macro](https://github.com/Meqlix/SuperHyperUltraUltimateParfectMacro)**  
-An Android automation application.
+An Android application currently in development.
 
 ## Languages
 
