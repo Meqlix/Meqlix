@@ -18,7 +18,7 @@
 
 ### Backend / Frameworks
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=009688) ![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-000000?style=for-the-badge&logo=socketdotio&logoColor=white)
+![.NET 8](https://img.shields.io/badge/.NET%208-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white) ![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white) ![DirectML](https://img.shields.io/badge/DirectML-0078D4?style=for-the-badge) ![SharpDX (Direct3D 11 / DXGI)](https://img.shields.io/badge/SharpDX%20(Direct3D%2011%20%2F%20DXGI)-107C10?style=for-the-badge) ![HidSharp](https://img.shields.io/badge/HidSharp-4B5563?style=for-the-badge) ![MouseKeyHook](https://img.shields.io/badge/MouseKeyHook-4B5563?style=for-the-badge)
 
 ### Cloud / Hosting
 
