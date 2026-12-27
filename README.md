@@ -1,12 +1,15 @@
-# Projects
-
-[BranchMacro](https://github.com/Meqlix/SuperHyperUltraUltimateParfectMacro) — 画面操作の手順を作成・実行するマクロツール。
-
-- **Android**：端末単体で利用
-- **iPhone**：Windows PCから[iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror)経由で操作
-- **Android（PC接続）**：Windows PCからADB経由で操作
-
 <table width="100%">
+<tr>
+<td colspan="2">
+<h1>Projects</h1>
+<p><a href="https://github.com/Meqlix/SuperHyperUltraUltimateParfectMacro">BranchMacro</a> — 画面操作の手順を作成・実行するマクロツール。</p>
+<ul>
+<li><strong>Android</strong>：端末単体で利用</li>
+<li><strong>iPhone</strong>：Windows PCから<a href="https://github.com/RayrenSX/iPhoneMirror">iPhoneMirror</a>経由で操作</li>
+<li><strong>Android（PC接続）</strong>：Windows PCからADB経由で操作</li>
+</ul>
+</td>
+</tr>
 <tr>
 <td width="55%" valign="top">
 <h2>Tech Stack</h2>
