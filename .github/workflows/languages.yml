@@ -55,11 +55,11 @@ jobs:
           svg.append(f'<text x="150" y="140" text-anchor="middle" style="font-size:38px;font-weight:600">{len(totals)}</text><text x="150" y="164" text-anchor="middle">Languages</text>')
           if not total: svg.append('<text x="180" y="100">No language data</text>')
           svg.append('</svg>')
-          open('languages.svg','w').write(''.join(svg))
+          open('languages-vertical.svg','w').write(''.join(svg))
           PY
       - name: Commit chart
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add languages.svg
+          git add languages-vertical.svg
           git diff --cached --quiet || (git commit -m 'Update language chart' && git pull --rebase origin main && git push)
