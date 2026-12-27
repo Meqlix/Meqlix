@@ -8,6 +8,12 @@
 <li><strong>iPhone</strong>：Windows PCから<a href="https://github.com/RayrenSX/iPhoneMirror">iPhoneMirror</a>経由で操作</li>
 <li><strong>Android（PC接続）</strong>：Windows PCからADB経由で操作</li>
 </ul>
+<p><a href="https://github.com/Meqlix/discord-vc-notify-bot">discord-vc-notify-bot</a> — VCに最初の1人が入室したときに参加可否の投票ボタン付きで通知するDiscord Bot。</p>
+<ul>
+<li><strong>複数サーバー・VC対応</strong>：サーバーごとに通知先・メンション・除外VC・クールダウンを<code>/vcnotify</code>で設定</li>
+<li><strong>リアルタイム更新</strong>：VC入退室に合わせて参加者数を更新し、全員退出で自動的に通話終了へ切り替え</li>
+<li><strong>導入</strong>：<a href="https://discord.com/oauth2/authorize?client_id=1416675839575330838&amp;permissions=216064&amp;integration_type=0&amp;scope=bot+applications.commands">招待リンク</a>からワンクリックでサーバーに追加可能</li>
+</ul>
 </td>
 </tr>
 </table>
