@@ -10,6 +10,9 @@
 </ul>
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
 <td width="55%" valign="top">
 <h2>Tech Stack</h2>
