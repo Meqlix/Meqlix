@@ -29,7 +29,7 @@
 </td>
 <td width="45%" valign="top">
 <h2>Top Languages</h2>
-<img src="./languages.svg" alt="Top Languages" width="450">
+<img src="https://raw.githubusercontent.com/Meqlix/Meqlix/main/languages.svg?v=2" alt="Top Languages" width="450">
 </td>
 </tr>
 </table>
