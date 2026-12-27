@@ -1,3 +1,7 @@
 ## Projects
 
-[Macro](https://github.com/Meqlix/SuperHyperUltraUltimateParfectMacro) — Android / Windows (in development)
+[Macro](https://github.com/Meqlix/SuperHyperUltraUltimateParfectMacro) — 画面操作の手順を作成・実行するマクロツール。
+
+- **Android**：端末単体で利用
+- **iPhone**：Windows PCからiPhoneMirror経由で操作
+- **Android（PC接続）**：Windows PCからADB経由で操作
