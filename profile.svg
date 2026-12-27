@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Meqlix — Software development">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Meq1ix — Software development">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#181c24"/><stop offset="1" stop-color="#0a0d13"/></linearGradient>
     <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#a1c8e8"/><stop offset="1" stop-color="#5a7294"/></linearGradient>
@@ -7,7 +7,7 @@
   <rect x="1" y="1" width="1198" height="298" rx="17" fill="url(#bg)" stroke="#334052" stroke-width="2"/>
   <rect x="760" y="2" width="438" height="296" rx="16" fill="url(#grid)"/>
   <path d="M108 80H154" stroke="#99b9d3" stroke-width="3" stroke-linecap="round"/>
-  <text x="105" y="164" fill="#f1f4f9" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Meqlix</text>
+  <text x="105" y="164" fill="#f1f4f9" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Meq1ix</text>
   <text x="109" y="208" fill="#a9b5c5" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="1">Software development</text>
   <g transform="translate(905 79)" fill="none" stroke="url(#accent)" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter">
     <path d="M0 140V0L70 83 140 0V140"/>
